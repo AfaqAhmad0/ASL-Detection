@@ -24,9 +24,10 @@ You can watch a quick demonstration of the application here:
 
 ## Demo Video
 
-<video src="Demo_video.mp4" controls width="600">
-  Your browser does not support the video tag.
-</video>
+   <video width="640" controls>
+     <source src="Demo_video.mp4" type="video/mp4" />
+     Your browser does not support the video tag.
+   </video>
 
 ### Dependencies 
 
