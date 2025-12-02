@@ -22,7 +22,7 @@ https://www.kaggle.com/grassknoted/asl-alphabet
 
 You can watch a quick demonstration of the application here:
 
-[![ASL Detection Demo](demo.gif)](Demo_video.mp4)
+[![ASL Detection Demo](demo-s.gif)](Demo_video.mp4)
 
 ### Dependencies 
 
